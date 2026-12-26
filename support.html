@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en" data-active-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayunando Support &amp; FAQ</title>
+  <meta name="description" content="Official support, troubleshooting, and frequently asked questions for Ayunando on iPhone, iPad, and Apple Watch.">
+  <link rel="icon" type="image/png" href="./assets/app-icon.png">
+  <link rel="apple-touch-icon" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script src="./assets/site.js" defer></script>
+</head>
+<body
+  data-title-en="Ayunando — Support & FAQ"
+  data-title-es="Ayunando — Soporte y Preguntas Frecuentes"
+>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="./index.html">
+        <img src="./assets/app-icon.png" alt="Ayunando app icon">
+        <span>Ayunando</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="./index.html">
+          <span data-lang="en">Overview</span>
+          <span data-lang="es">Inicio</span>
+        </a>
+        <a class="active" href="./support.html">
+          <span data-lang="en">Support</span>
+          <span data-lang="es">Soporte</span>
+        </a>
+        <a href="./privacy.html">
+          <span data-lang="en">Privacy</span>
+          <span data-lang="es">Privacidad</span>
+        </a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="es" aria-pressed="false">ES</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="pill">
+        <span data-lang="en">Ayunando Help Center</span>
+        <span data-lang="es">Centro de Ayuda de Ayunando</span>
+      </div>
+
+      <h1>
+        <span data-lang="en">Support &amp; Frequently Asked Questions</span>
+        <span data-lang="es">Soporte y Preguntas Frecuentes</span>
+      </h1>
+
+      <p class="lead">
+        <span data-lang="en">Need help with fasting timers, Zero imports, Apple Health, iCloud sync, or Apple Watch? Check the quick answers below or email us directly — we're happy to help.</span>
+        <span data-lang="es">¿Necesitas ayuda con el temporizador, importación desde Zero, Apple Salud, iCloud o Apple Watch? Consulta las respuestas rápidas o escríbenos directamente.</span>
+      </p>
+    </section>
+
+    <section>
+      <div class="card card-accent">
+        <h2>
+          <span data-lang="en">Contact Support</span>
+          <span data-lang="es">Contactar a Soporte</span>
+        </h2>
+        <p data-lang="en">Send questions, bug reports, or feature suggestions to our support email. When reporting an issue, sharing your device model (iPhone / iPad / Apple Watch) and iOS / watchOS version helps us resolve it faster. Typical response time: 1–2 business days.</p>
+        <p data-lang="es">Envíanos tus dudas, reportes de errores o sugerencias por correo electrónico. Si reportas un problema, incluir tu dispositivo (iPhone / iPad / Apple Watch) y versión de iOS / watchOS nos ayuda a resolverlo más rápido. Tiempo habitual de respuesta: 1 a 2 días hábiles.</p>
+
+        <div class="email-box">
+          <span class="email-code">Support.hmltprz@icloud.com</span>
+          <a class="btn btn-primary" href="mailto:Support.hmltprz@icloud.com?subject=Ayunando%20Support">
+            <span data-lang="en">Email Support</span>
+            <span data-lang="es">Enviar Correo</span>
+          </a>
+          <button type="button" class="btn btn-secondary" data-copy-email="Support.hmltprz@icloud.com">
+            <span data-lang="en">Copy Email</span>
+            <span data-lang="es">Copiar Correo</span>
+          </button>
+        </div>
+        <div id="copy-feedback" class="copy-feedback" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>
+        <span data-lang="en">Frequently Asked Questions</span>
+        <span data-lang="es">Preguntas Frecuentes</span>
+      </h2>
+
+      <!-- English FAQs -->
+      <div class="faq-list" data-lang="en">
+        <details class="faq" open>
+          <summary>How do I import my fasting history from Zero?</summary>
+          <div class="faq-body">
+            <p>Export your fasting log from Zero as either a <strong>JSON</strong> or <strong>CSV</strong> file and save it to the iOS <strong>Files</strong> app (or iCloud Drive).</p>
+            <p>In Ayunando, open <strong>Settings → Import from Zero</strong>, pick your file, review the parsed preview, and confirm. Duplicates are skipped automatically so your history stays clean.</p>
+          </div>
+        </details>
+
+        <details class="faq">
+          <summary>How does iCloud Sync &amp; iCloud Drive Backup work?</summary>
+          <div class="faq-body">
+            <p>When you are signed in to iCloud on your Apple devices, Ayunando automatically syncs your fasting sessions, custom plans, and water entries using your private iCloud container.</p>
+            <p>You can also tap <strong>Settings → iCloud → Back Up Now</strong> at any time to save a full JSON snapshot to iCloud Drive or export JSON/CSV manually.</p>
+          </div>
+        </details>
+
+        <details class="faq">
+          <summary>How do I connect or manage Apple Health permissions?</summary>
+          <div class="faq-body">
+            <p>Go to <strong>Settings → Apple Health</strong> in Ayunando and tap <strong>Connect Apple Health</strong>. You control every read/write toggle individually (age, height, weight, water intake, and optional mindful minutes).</p>
+            <p>You can change or revoke permissions anytime in iOS <strong>Settings → Health → Data Access &amp; Devices → Ayunando</strong>.</p>
+          </div>
+        </details>
+
+        <details class="faq">
+          <summary>My Apple Watch or Home Screen Widget isn't updating immediately</summary>
+          <div class="faq-body">
+            <p>Make sure Ayunando is installed on your paired Apple Watch via the iPhone <strong>Watch</strong> app, and open Ayunando once on your iPhone to push the latest state. For Lock Screen and Home Screen widgets, iOS refreshes timelines automatically when you start, end, or edit a fast or log water.</p>
+          </div>
+        </details>
+
+        <details class="faq">
+          <summary>Can I change my fasting plan or start time after starting a fast?</summary>
+          <div class="faq-body">
+            <p>Yes. Tap the plan badge on the Timer screen (or <strong>Settings → Fasting Plan</strong>) to switch protocols mid-fast without losing your original start time. You can also adjust your start time or edit completed sessions anytime from the <strong>History</strong> tab.</p>
+          </div>
+        </details>
+
+        <details class="faq">
+          <summary>Are there any subscriptions or hidden in-app purchases?</summary>
+          <div class="faq-body">
+            <p>No. Ayunando is a single one-time purchase. Every fasting protocol, custom plan, gauge style, widget, Apple Watch app, Apple Health integration, and import/export tool is included forever with zero subscriptions and zero ads.</p>
+          </div>
+        </details>
+
+        <details class="faq">
+          <summary>How do I export or delete all my data?</summary>
+          <div class="faq-body">
+            <p>Open <strong>Settings → Export JSON</strong> or <strong>Export CSV</strong> to save a full copy of your history anywhere you choose. To remove stored history, go to <strong>Settings → Data → Clear Completed History</strong>, or uninstall the app to remove local device data.</p>
+          </div>
+        </details>
+      </div>
+
+      <!-- Spanish FAQs -->
+      <div class="faq-list" data-lang="es">
+        <details class="faq" open>
+          <summary>¿Cómo importo mi historial de ayunos desde Zero?</summary>
+          <div class="faq-body">
+            <p>Exporta tus registros desde Zero en formato <strong>JSON</strong> o <strong>CSV</strong> y guarda el archivo en la app <strong>Archivos</strong> (o iCloud Drive).</p>
+            <p>En Ayunando, ve a <strong>Ajustes → Importar desde Zero</strong>, selecciona el archivo, revisa la vista previa y confirma. Los registros duplicados se omiten automáticamente.</p>
+          </div>
+        </details>
+
+        <details class="faq">
+          <summary>¿Cómo funciona la sincronización con iCloud y la copia en iCloud Drive?</summary>
+          <div class="faq-body">
+            <p>Si iniciaste sesión en iCloud en tus dispositivos Apple, Ayunando sincroniza automáticamente tus ayunos, planes personalizados y registros de agua mediante tu contenedor privado de iCloud.</p>
+            <p>También puedes tocar <strong>Ajustes → iCloud → Respaldar Ahora</strong> cuando quieras para guardar una copia completa en JSON en iCloud Drive, o exportar manualmente en JSON/CSV.</p>
+          </div>
+        </details>
+
+        <details class="faq">
+          <summary>¿Cómo conecto o gestiono los permisos de Apple Salud?</summary>
+          <div class="faq-body">
+            <p>Ve a <strong>Ajustes → Apple Salud</strong> dentro de Ayunando y toca <strong>Conectar Apple Salud</strong>. Puedes activar o desactivar individualmente cada permiso (edad, estatura, peso, consumo de agua y minutos de atención plena).</p>
+            <p>Puedes modificar o revocar el acceso en cualquier momento desde iOS en <strong>Configuración → Salud → Acceso a datos y dispositivos → Ayunando</strong>.</p>
+          </div>
+        </details>
+
+        <details class="faq">
+          <summary>Mi Apple Watch o Widget no se actualiza al instante</summary>
+          <div class="faq-body">
+            <p>Verifica que Ayunando esté instalada en tu Apple Watch desde la app <strong>Watch</strong> del iPhone y abre Ayunando en el iPhone para enviar el estado más reciente. Los widgets de Pantalla de Inicio y Pantalla Bloqueada se actualizan automáticamente al iniciar, terminar o editar un ayuno o registrar agua.</p>
+          </div>
+        </details>
+
+        <details class="faq">
+          <summary>¿Puedo cambiar de plan o ajustar la hora de inicio durante un ayuno?</summary>
+          <div class="faq-body">
+            <p>Sí. Toca la etiqueta del plan en la pantalla del temporizador (o en <strong>Ajustes → Plan de Ayuno</strong>) para cambiar de protocolo sin perder tu hora de inicio original. También puedes editar sesiones pasadas en la pestaña <strong>Historial</strong>.</p>
+          </div>
+        </details>
+
+        <details class="faq">
+          <summary>¿Tiene suscripciones o compras integradas ocultas?</summary>
+          <div class="faq-body">
+            <p>No. Ayunando es una app de pago único. Todos los protocolos, planes personalizados, medidores, widgets, app de Apple Watch, Apple Salud y herramientas de importación/exportación están incluidos para siempre, sin suscripciones ni anuncios.</p>
+          </div>
+        </details>
+
+        <details class="faq">
+          <summary>¿Cómo exporto o elimino todos mis datos?</summary>
+          <div class="faq-body">
+            <p>Abre <strong>Ajustes → Exportar JSON</strong> o <strong>Exportar CSV</strong> para guardar una copia completa donde prefieras. Para borrar tu historial guardado, ve a <strong>Ajustes → Datos → Borrar Historial Completado</strong> o desinstala la app para eliminar los datos locales.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <div class="notice">
+        <strong data-lang="en">Wellness Notice:</strong>
+        <strong data-lang="es">Aviso de Bienestar:</strong>
+        <span data-lang="en"> Ayunando is intended for general wellness and personal habit tracking only and does not provide medical advice, diagnosis, or treatment. Consult a qualified healthcare professional before starting or changing any fasting routine.</span>
+        <span data-lang="es"> Ayunando está diseñado únicamente para bienestar general y seguimiento personal de hábitos, y no ofrece asesoramiento médico, diagnóstico ni tratamiento. Consulta a un profesional de la salud antes de iniciar o modificar cualquier rutina de ayuno.</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Ayunando</div>
+      <div class="footer-links">
+        <a href="./index.html">
+          <span data-lang="en">Overview</span>
+          <span data-lang="es">Inicio</span>
+        </a>
+        <a href="./privacy.html">
+          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="es">Política de Privacidad</span>
+        </a>
+        <a href="mailto:Support.hmltprz@icloud.com">Support.hmltprz@icloud.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
