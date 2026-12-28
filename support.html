@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ayunando Support &amp; FAQ</title>
-  <meta name="description" content="Official support, troubleshooting, and frequently asked questions for Ayunando on iPhone, iPad, and Apple Watch.">
+  <meta name="description" content="Official support, ticketing portal, troubleshooting, and frequently asked questions for Ayunando on iPhone, iPad, and Apple Watch.">
   <link rel="icon" type="image/png" href="./assets/app-icon.png">
   <link rel="apple-touch-icon" href="./assets/app-icon.png">
   <link rel="stylesheet" href="./assets/site.css">
@@ -59,32 +59,44 @@
       </h1>
 
       <p class="lead">
-        <span data-lang="en">Need help with fasting timers, Zero imports, Apple Health, iCloud sync, or Apple Watch? Check the quick answers below or email us directly — we're happy to help.</span>
-        <span data-lang="es">¿Necesitas ayuda con el temporizador, importación desde Zero, Apple Salud, iCloud o Apple Watch? Consulta las respuestas rápidas o escríbenos directamente.</span>
+        <span data-lang="en">Need help with fasting timers, Zero imports, Apple Health, iCloud sync, or Apple Watch? Check the quick answers below or open a private support ticket in our Help Center.</span>
+        <span data-lang="es">¿Necesitas ayuda con el temporizador, importación desde Zero, Apple Salud, iCloud o Apple Watch? Consulta las respuestas rápidas o envía un ticket privado en nuestro Centro de Ayuda.</span>
       </p>
     </section>
 
-    <section>
+    <section id="contact">
       <div class="card card-accent">
         <h2>
-          <span data-lang="en">Contact Support</span>
-          <span data-lang="es">Contactar a Soporte</span>
+          <span data-lang="en">Submit a Support Ticket</span>
+          <span data-lang="es">Enviar un Ticket de Soporte</span>
         </h2>
-        <p data-lang="en">Send questions, bug reports, or feature suggestions to our support email. When reporting an issue, sharing your device model (iPhone / iPad / Apple Watch) and iOS / watchOS version helps us resolve it faster. Typical response time: 1–2 business days.</p>
-        <p data-lang="es">Envíanos tus dudas, reportes de errores o sugerencias por correo electrónico. Si reportas un problema, incluir tu dispositivo (iPhone / iPad / Apple Watch) y versión de iOS / watchOS nos ayuda a resolverlo más rápido. Tiempo habitual de respuesta: 1 a 2 días hábiles.</p>
+        <p data-lang="en">Submit private questions, bug reports, or feature suggestions through the Ayunando Support Portal. When reporting an issue, sharing your device model (iPhone / iPad / Apple Watch) and iOS / watchOS version helps us resolve it faster. Typical response time: 1–2 business days.</p>
+        <p data-lang="es">Envía dudas privadas, reportes de errores o sugerencias a través del Portal de Soporte de Ayunando. Si reportas un problema, incluir tu dispositivo (iPhone / iPad / Apple Watch) y versión de iOS / watchOS nos ayuda a resolverlo más rápido. Tiempo habitual de respuesta: 1 a 2 días hábiles.</p>
 
-        <div class="email-box">
-          <span class="email-code">Support.hmltprz@icloud.com</span>
-          <a class="btn btn-primary" href="mailto:Support.hmltprz@icloud.com?subject=Ayunando%20Support">
-            <span data-lang="en">Email Support</span>
-            <span data-lang="es">Enviar Correo</span>
+        <div class="support-actions">
+          <a class="btn btn-primary" href="https://ayunando.atlassian.net/helpcenter/AS" target="_blank" rel="noopener">
+            <span data-lang="en">Open Support Portal</span>
+            <span data-lang="es">Abrir Portal de Soporte</span>
           </a>
-          <button type="button" class="btn btn-secondary" data-copy-email="Support.hmltprz@icloud.com">
-            <span data-lang="en">Copy Email</span>
-            <span data-lang="es">Copiar Correo</span>
-          </button>
         </div>
-        <div id="copy-feedback" class="copy-feedback" aria-live="polite"></div>
+
+        <div class="support-alt">
+          <p class="support-alt-label" data-lang="en">Prefer email? Send a message to our automated ticket inbox:</p>
+          <p class="support-alt-label" data-lang="es">¿Prefieres correo electrónico? Escribe a nuestra bandeja automática de tickets:</p>
+
+          <div class="email-box">
+            <span class="email-code">customerservice@ayunando.atlassian.net</span>
+            <a class="btn btn-secondary" href="mailto:customerservice@ayunando.atlassian.net?subject=Ayunando%20Support">
+              <span data-lang="en">Email Ticket</span>
+              <span data-lang="es">Enviar Correo</span>
+            </a>
+            <button type="button" class="btn btn-secondary" data-copy-email="customerservice@ayunando.atlassian.net">
+              <span data-lang="en">Copy Email</span>
+              <span data-lang="es">Copiar Correo</span>
+            </button>
+          </div>
+          <div id="copy-feedback" class="copy-feedback" aria-live="polite"></div>
+        </div>
       </div>
     </section>
 
@@ -231,7 +243,10 @@
           <span data-lang="en">Copyright</span>
           <span data-lang="es">Derechos</span>
         </a>
-        <a href="mailto:Support.hmltprz@icloud.com">Support.hmltprz@icloud.com</a>
+        <a href="https://ayunando.atlassian.net/helpcenter/AS" target="_blank" rel="noopener">
+          <span data-lang="en">Support Portal</span>
+          <span data-lang="es">Portal de Soporte</span>
+        </a>
       </div>
     </div>
   </footer>
